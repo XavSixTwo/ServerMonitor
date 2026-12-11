@@ -31,6 +31,8 @@ Server Monitor est une application macOS native qui se connecte à vos machines 
 
 Configuration requise : macOS 13 ou plus récent.
 
+📄 Un [mode d'emploi illustré en PDF](Server-Monitor-Installation.pdf) détaille ces étapes, avec les messages que macOS peut afficher.
+
 ## Premiers pas
 
 1. Sur la machine à surveiller, activez l'accès SSH (sur un Mac : *Réglages Système › Général › Partage › Session à distance*).
