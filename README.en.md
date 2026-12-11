@@ -8,7 +8,7 @@ Server Monitor is a native macOS app that connects to your machines over SSH, re
 
 [**Download the latest version**](../../releases/latest)
 
-![Server overview: processor, memory, storage, Docker, network and websites](01-vue-ensemble.png)
+![Server overview: processor, memory, storage, Docker, network and websites](images/01-vue-ensemble.png)
 
 *The screenshots show the French interface; the app switches to English automatically on a Mac that isn't set to French.*
 
@@ -16,31 +16,31 @@ Server Monitor is a native macOS app that connects to your machines over SSH, re
 
 **A server at a glance**: live gauges, charts, disk and website status.
 
-![Overview of an O2Switch shared hosting account](07-o2switch-vue-ensemble.png)
+![Overview of an O2Switch shared hosting account](images/07-o2switch-vue-ensemble.png)
 
 **Websites, SSL certificates and hosting**: availability, response time, certificate expiry, Docker disk usage.
 
-![Websites, SSL certificates and Docker space](02-sites-hebergement.png)
+![Websites, SSL certificates and Docker space](images/02-sites-hebergement.png)
 
 **Shared hosting (cPanel)**: disk space, bandwidth and databases.
 
-![cPanel hosting and databases](06-o2switch-hebergement.png)
+![cPanel hosting and databases](images/06-o2switch-hebergement.png)
 
 **Docker**: containers grouped by project, resources used, start, stop and logs.
 
-![Docker containers](03-docker.png)
+![Docker containers](images/03-docker.png)
 
 **Processes**: the biggest consumers of processor and memory.
 
-![Process list](04-processus.png)
+![Process list](images/04-processus.png)
 
 **ComfyUI machine**: video memory, processor, generation queue.
 
-![Monitoring a ComfyUI machine](08-comfyui.png)
+![Monitoring a ComfyUI machine](images/08-comfyui.png)
 
 **Settings**: what each server displays, its address, the websites to watch.
 
-![Server settings](05-reglages.png)
+![Server settings](images/05-reglages.png)
 
 ## What the app monitors
 
