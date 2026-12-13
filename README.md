@@ -48,11 +48,12 @@ Server Monitor est une application macOS native qui se connecte à vos machines 
 - **Docker** : liste des conteneurs, état et ressources utilisées, et taille des bases de données qu'ils hébergent.
 - **Bases de données** : MySQL / MariaDB, PostgreSQL, MongoDB, ClickHouse, SQL Server et Redis, en conteneur, installées directement sur le serveur ou sur un hébergement mutualisé.
 - **Machines Windows** équipées de ComfyUI.
-- **Sites web** : disponibilité et temps de réponse.
+- **Sites web** : disponibilité, temps de réponse et langage détecté (PHP, Python, Node.js…), y compris pour les conteneurs Docker.
 
 ## Pensé pour tourner en fond
 
 - **Barre des menus** : l'état de tous vos serveurs en un coup d'œil, sans ouvrir de fenêtre.
+- **Mode économie d'énergie** : sans fenêtre ouverte, les mesures s'espacent (15 s par défaut, réglable) pour une consommation de processeur d'environ 1 %. Les alertes restent actives.
 - **Notifications d'alerte** quand un serveur ne répond plus ou qu'un indicateur devient préoccupant.
 - **Historique conservé 24 heures**, même si vous fermez l'app. Une ligne grise indique clairement les périodes où rien n'a été mesuré (app fermée, Mac en veille).
 - **Mises à jour intégrées** : l'app vérifie ici même s'il existe une nouvelle version et l'installe en un clic.
