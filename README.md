@@ -32,7 +32,7 @@ Server Monitor est une application macOS native qui se connecte à vos machines 
 
 ![Liste des processus](images/04-processus.png)
 
-**Machine ComfyUI** : mémoire vidéo, processeur, file de générations.
+**Machine ComfyUI** : charge et température du GPU, mémoire vidéo, processeur, file de générations.
 
 ![Surveillance d'une machine ComfyUI](images/08-comfyui.png)
 

@@ -34,7 +34,7 @@ Server Monitor is a native macOS app that connects to your machines over SSH, re
 
 ![Process list](images/en/04-processus.png)
 
-**ComfyUI machine**: video memory, processor, generation queue.
+**ComfyUI machine**: GPU load and temperature, video memory, processor, generation queue.
 
 ![Monitoring a ComfyUI machine](images/en/08-comfyui.png)
 
