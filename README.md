@@ -10,6 +10,8 @@ Server Monitor est une application macOS native qui se connecte à vos machines 
 
 ![Vue d'ensemble d'un serveur : processeur, mémoire, stockage, Docker, réseau et sites web](images/01-vue-ensemble.png)
 
+Les derniers changements importants sont listés dans [Nouveautés](NOUVEAUTES.md).
+
 ## Aperçu
 
 **Un serveur d'un coup d'œil** : jauges en direct, courbes, état des disques et des sites web.

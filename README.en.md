@@ -12,6 +12,8 @@ Server Monitor is a native macOS app that connects to your machines over SSH, re
 
 *The screenshots show the French interface; the app switches to English automatically on a Mac that isn't set to French.*
 
+The latest important changes are listed in [What's new](WHATS-NEW.md).
+
 ## Overview
 
 **A server at a glance**: live gauges, charts, disk and website status.
