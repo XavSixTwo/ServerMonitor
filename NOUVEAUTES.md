@@ -4,6 +4,9 @@
 
 Les changements importants de Server Monitor depuis ses débuts. Le détail des dernières versions est sur la page des [versions](../../releases).
 
+## 0.2.24
+- **Terminal SSH** : nouveau bouton dans la barre d'outils (à côté du Partage d'écran) qui ouvre une session SSH sur le serveur dans le Terminal, avec la clé de l'app. Clic droit sur un serveur de la barre latérale : « Terminal SSH » et « Partage d'écran ».
+
 ## 0.2.23
 - **Barre des menus** : la jauge « Disque » suit le disque choisi dans la tuile Stockage du tableau de bord.
 - **Icônes des serveurs** : option « Remplir tout l'espace », fond de la couleur des bords du logo (les deux se combinent) et sélecteur de couleur pour personnaliser le fond.
