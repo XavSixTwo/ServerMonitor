@@ -4,6 +4,9 @@
 
 The important changes in Server Monitor since the beginning. Full notes for the latest versions are on the [releases](../../releases) page.
 
+## 0.2.24
+- **SSH Terminal**: new toolbar button (next to Screen Sharing) that opens an SSH session to the server in Terminal, using the app's key. Right-click a server in the sidebar for "SSH Terminal" and "Screen Sharing".
+
 ## 0.2.23
 - **Menu bar**: the "Disk" gauge follows the disk selected in the dashboard's Storage tile.
 - **Server icons**: "Fill the whole icon" option, background in the logo's edge colour (the two combine) and a colour picker to customise the background.
