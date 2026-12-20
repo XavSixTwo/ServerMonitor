@@ -4,6 +4,9 @@
 
 Les changements importants de Server Monitor depuis ses débuts. Le détail des dernières versions est sur la page des [versions](../../releases).
 
+## 0.2.25
+- **ComfyUI** : les mesures processeur et GPU reviennent toutes seules si leur connexion s'arrête (par exemple après une veille). Vérification légère toutes les 30 s, reconnexion seulement si ComfyUI répond ; option dans les réglages du serveur.
+
 ## 0.2.24
 - **Terminal SSH** : nouveau bouton dans la barre d'outils (à côté du Partage d'écran) qui ouvre une session SSH sur le serveur dans le Terminal, avec la clé de l'app. Clic droit sur un serveur de la barre latérale : « Terminal SSH » et « Partage d'écran ».
 
