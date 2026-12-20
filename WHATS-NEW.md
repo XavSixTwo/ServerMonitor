@@ -4,6 +4,9 @@
 
 The important changes in Server Monitor since the beginning. Full notes for the latest versions are on the [releases](../../releases) page.
 
+## 0.2.25
+- **ComfyUI**: CPU and GPU readings come back on their own if their connection stops (after sleep, for example). Light check every 30 s, reconnects only if ComfyUI responds; option in the server settings.
+
 ## 0.2.24
 - **SSH Terminal**: new toolbar button (next to Screen Sharing) that opens an SSH session to the server in Terminal, using the app's key. Right-click a server in the sidebar for "SSH Terminal" and "Screen Sharing".
 
