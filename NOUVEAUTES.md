@@ -4,6 +4,10 @@
 
 Les changements importants de Server Monitor depuis ses débuts. Le détail des dernières versions est sur la page des [versions](../../releases).
 
+## 0.2.26
+- **ComfyUI** : les mesures processeur et GPU ne disparaissent plus quand deux extensions de surveillance (UmeAiRT, Crystools…) diffusent en même temps et que l'une a son moniteur coupé. Petit diagnostic sous les tuiles quand une mesure manque.
+- **Tuile Processeur** de ComfyUI : seulement le pic (et la température si l'extension la fournit).
+
 ## 0.2.25
 - **ComfyUI** : les mesures processeur et GPU reviennent toutes seules si leur connexion s'arrête (par exemple après une veille). Vérification légère toutes les 30 s, reconnexion seulement si ComfyUI répond ; option dans les réglages du serveur.
 
