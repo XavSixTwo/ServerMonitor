@@ -4,6 +4,9 @@
 
 The important changes in Server Monitor since the beginning. Full notes for the latest versions are on the [releases](../../releases) page.
 
+## 0.2.27
+- **ComfyUI**: CPU and GPU readings come back on their own after the PC or Mac sleeps, or ComfyUI restarts: a connection that has carried nothing for 90 s is reopened, without waiting for a reply that would never come.
+
 ## 0.2.26
 - **ComfyUI**: CPU and GPU readings no longer disappear when two monitoring extensions (UmeAiRT, Crystools…) broadcast at the same time and one has its monitor off. Small diagnostic under the tiles when a reading is missing.
 - ComfyUI **Processor tile**: peak only (and temperature if the extension provides it).
